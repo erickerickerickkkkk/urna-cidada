@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+.env
+firebase-key.json
+*service-account*.json
+*firebase-adminsdk*.json
